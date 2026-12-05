@@ -1,13 +1,5 @@
 import sys
-
-
 def kth_element(a, b, k):
-    """Return the 1-based k-th element in the union of two sorted arrays.
-
-    Binary-search a partition of the smaller array. A valid partition has
-    exactly k elements on its left and every left-side value <= every
-    right-side value. This avoids merging the arrays.
-    """
     if len(a) > len(b):
         a, b = b, a
 
